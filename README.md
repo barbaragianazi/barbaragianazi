@@ -38,4 +38,11 @@ Crio interfaces e ferramentas que resolvem problemas do dia a dia, de protótipo
 
 - [Create Your Monster](https://github.com/barbaragianazi/create-your-monster): configurador 3D de latas em tempo real, conceitual e não oficial ([testar](https://createyourmonster.vercel.app/))
 
+## 🐍 Contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/barbaragianazi/barbaragianazi/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/barbaragianazi/barbaragianazi/output/github-snake.svg" />
+  <img alt="Cobrinha percorrendo o gráfico de contribuições" src="https://raw.githubusercontent.com/barbaragianazi/barbaragianazi/output/github-snake.svg" />
+</picture>
 
